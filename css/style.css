@@ -38,6 +38,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
   justify-content: space-between;
   align-items: center;
   padding: 1% 2%;
+  gap: 1.5em;
  }
 
  .top-left-img {
@@ -272,7 +273,12 @@ img {
 }
 
 .top-left-img {
+  width: 8em;
+}
 
+.top-header h1 {
+  font-size: 2em;
+  padding-left: 0.5em;
 }
 
 }
