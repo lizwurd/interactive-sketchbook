@@ -205,7 +205,7 @@ footer {
 
 }
 
-@media screen and (max-width: 30em) {
+@media screen and (max-width: 480em) {
 
     nav {
     display: flex;
@@ -218,6 +218,10 @@ footer {
 nav a {
   font-weight: bold;
   font-size: 1.5em;
+  border: 2px solid white;
+  padding: 0.5em;
+  margin-right: 0;
+  text-align: center;
 }
 
 .container img {
@@ -250,7 +254,7 @@ nav a {
 }
 
 .top-left-img {
-  width: 3em;
+  width: 8em;
 }
 
 .top-header h1 {
