@@ -21,10 +21,18 @@
     transition-duration: 2s;
 }
 
-body {
-	background-color: #97978f;
-	color: #000;
+a {
+    text-decoration: none;
+    color: #ea5421;
+}
 
+ html {
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+body {
+    color: #26241C;
+	background-color: #75756f;
 }
 
  .top-header {
@@ -69,7 +77,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #008000;
+    color: #ea5421;
 }
 
 header {
@@ -84,8 +92,8 @@ header {
 
 
 h1 {
-	color: #000;
-	font-size: 48px;
+	color: #26241C;;
+	font-size: 3em;
 	display: flex;
 	flex-direction: row;
 	flex-wrap: nowrap;

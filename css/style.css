@@ -28,7 +28,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
  */
  html {
     color: #26241C;
-    background-color: #97978f;
+    background-color: #75756f;
     font-family: Arial, Helvetica, sans-serif;
  }
 
@@ -39,6 +39,11 @@ go ahead and play with these, can you get the colors to change? What do you noti
   align-items: center;
   padding: 1% 2%;
   gap: 1.5em;
+ }
+
+ .top-header h1 {
+  flex: 1;
+  padding-right: 2em;
  }
 
  .top-left-img {
@@ -84,7 +89,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #008000;
+    color: #ea5421;
 }
 
 .email-container {
@@ -154,7 +159,9 @@ img {
 }
 
 .links a {
-  color: inherit;
+  text-decoration: none;
+  color: #ea5421;
+  margin-right: 20px;
 }
 
 .circle:hover {
@@ -176,6 +183,15 @@ footer {
     flex-direction: column;
     flex-wrap: nowrap;
     justify-content: center;
+}
+
+    nav a {
+    font-weight: bold;
+    font-size: 1.5em;
+    border: 2px solid white;
+    padding: 0.5em;
+    margin-right: 0;
+    text-align: center;
 }
 
 .container img {
